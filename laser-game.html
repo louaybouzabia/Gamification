@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Village NIRD — Plateforme pédagogique</title>
+
+<style>
+:root{
+  --bg: #071026;
+  --accent: #00e6ff;
+}
+html,body{
+  margin:0;
+  font-family:Inter,Arial;
+  background:linear-gradient(180deg,#02040b,var(--bg));
+  color:#e6f7ff;
+}
+
+/* header */
+.header{
+  position:fixed; top:12px; left:12px; right:12px;
+  display:flex; align-items:center; gap:12px;
+}
+.brand{
+  background:rgba(255,255,255,0.06);
+  padding:10px 14px; border-radius:10px;
+  font-weight:700; color:var(--accent);
+}
+
+/* main layout */
+.container{
+  margin-top:90px; padding:20px;
+  display:grid; grid-template-columns:1fr 380px; gap:20px;
+}
+@media(max-width:900px){
+  .container{ grid-template-columns:1fr; }
+}
+
+/* content blocks */
+.resource{
+  background:rgba(255,255,255,0.04);
+  padding:14px; border-radius:10px;
+  margin-bottom:14px;
+}
+.resource h3{ margin:0 0 6px; }
+.hint{ font-size:13px; opacity:.85; }
+
+/* sidebar */
+.sidebar{
+  background:rgba(255,255,255,0.04);
+  padding:14px; border-radius:10px;
+}
+.tip{
+  background:rgba(255,255,255,0.06);
+  padding:8px; border-radius:8px;
+  font-size:14px; margin-bottom:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="brand">Village Numérique Résistant — Nuit de l'Info 2025</div>
+</div>
+
+<div class="container">
+  <div class="content">
+
+    <h2>Comment rendre un établissement scolaire plus résistant aux Big Tech</h2>
+
+    <div class="resource">
+      <h3>Systèmes d'exploitation propriétaires (Windows)</h3>
+      <p>Fin du support, mises à jour imposées, dépendance aux licences.</p>
+      <span class="hint">Astuce NIRD : Migrer progressivement vers GNU/Linux sur le matériel compatible.</span>
+      <div class="nird-info">
+    <h2>⚠️ Les limites des systèmes d’exploitation propriétaires comme Windows</h2>
+    <img src="img/linux_vs_windows.png" style=" display: block;margin: 0 auto; max-width: 100%" alt="">
+    <h3>🔹 Fin de support & risques de sécurité</h3>
+    <p>
+        Windows 10 a officiellement atteint sa fin de support le <strong>14 octobre 2025</strong>.
+        Après cette date, Microsoft ne fournit plus de correctifs de sécurité ni de mises à jour.
+    </p>
+    <ul>
+        <li>Vulnérabilités qui s’accumulent.</li>
+        <li>Risques accrus concernant les données.</li>
+        <li>Logiciels incompatibles.</li>
+        <li>Diminution de la conformité RGPD.</li>
+    </ul>
+
+    <h3>🔹 Mises à jour imposées, obsolescence forcée, coûts</h3>
+    <p>
+        Windows nécessite du matériel récent → de nombreux PC deviennent artificiellement obsolètes.
+        Les licences et abonnements créent une dépendance financière continue.
+    </p>
+
+    <h2>🌱 Pourquoi migrer vers GNU/Linux</h2>
+
+    <h3>✅ Indépendance & longévité du matériel</h3>
+    <p>
+        GNU/Linux fonctionne très bien sur du matériel ancien ou modeste.
+        Cela prolonge la durée de vie des postes de <strong>5 à 10 ans</strong>.
+    </p>
+
+    <h3>✅ Protection des données & souveraineté numérique</h3>
+    <p>
+        Pas de collecte non maîtrisée, pas de backdoor.  
+        Possibilité d’héberger des outils en interne → respect du RGPD.
+    </p>
+
+    <h3>✅ Valeurs pédagogiques du libre</h3>
+    <p>
+        Favorise la compréhension du numérique, l’esprit critique et l’autonomie.
+    </p>
+
+    <h2>📊 Données réelles (2025)</h2>
+    <ul>
+        <li><strong>70 %</strong> des PC tournent sous Windows</li>
+        <li><strong>Linux : ~4 %</strong> mais en croissance</li>
+        <li>Windows 10 encore très utilisé malgré la fin de support</li>
+    </ul>
+
+    <h2>🎯 Pour un établissement scolaire : devenir un « Village Résistant »</h2>
+    <ul>
+        <li>✔ Résister à l’obsolescence programmée</li>
+        <li>✔ Réduire fortement les coûts</li>
+        <li>✔ Protéger les données des élèves</li>
+        <li>✔ Promouvoir un numérique responsable</li>
+        <li>✔ Former à un numérique ouvert et éthique</li>
+    </ul>
+    
+</div>
+
+<style>
+.nird-info {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 15px;
+    font-family: "Segoe UI", sans-serif;
+    line-height: 1.6;
+    border: 1px solid #334155;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    animation: fadeIn 0.8s ease;
+}
+
+.nird-info h2 {
+    color: #38bdf8;
+    margin-top: 20px;
+}
+
+.nird-info h3 {
+    color: #7dd3fc;
+    margin-top: 15px;
+}
+
+.nird-info ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.nird-info li {
+    padding: 5px 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .nird-info {
+        padding: 18px;
+        font-size: 14px;
+    }
+}
+</style>
+
+    </div>
+
+    <div class="resource">
+      <h3>Stockage hors-UE & Cloud propriétaire</h3>
+      <p>Données hébergées sous juridictions étrangères.</p>
+      <span class="hint">Astuce NIRD : Préférer des services européens ou auto-hébergés.</span>
+      
+    </div>
+
+    <div class="resource">
+      <h3>Écosystèmes fermés et coûteux</h3>
+      <p>Formats propriétaires, dépendance aux abonnements.</p>
+      <span class="hint">Astuce NIRD : Promouvoir les formats ouverts (ODF) & LibreOffice.</span>
+    </div>
+
+    <div class="resource">
+      <h3>Services centralisés</h3>
+      <p>Dépendance aux plateformes tierces.</p>
+      <span class="hint">Astuce NIRD : Favoriser les alternatives décentralisées.</span>
+    </div>
+
+    <div class="resource">
+      <h3>Obsolescence matérielle</h3>
+      <p>Renouvellement forcé malgré matériel fonctionnel.</p>
+      <span class="hint">Astuce NIRD : Politique d’achat durable & réemploi.</span>
+    </div>
+
+    <div class="resource">
+      <h3>Réseaux sociaux dominants</h3>
+      <p>Dépendance à la monétisation des données.</p>
+      <span class="hint">Astuce NIRD : Sensibiliser à Mastodon / Matrix.</span>
+    </div>
+
+  </div>
+
+  <aside class="sidebar">
+    <h3>Principes NIRD</h3>
+    <div class="tip">Inclusif — former toute la communauté éducative.</div>
+    <div class="tip">Responsable — protection des données.</div>
+    <div class="tip">Durable — allonger la vie du matériel.</div>
+  </aside>
+</div>
+
+</body>
+</html>
